@@ -1,7 +1,7 @@
 {
-  "asof_utc": "2026-12-09T00:38:12+00:00",
-  "asof_local": "2026-12-08T18:38:12-06:00",
-  "market_status_score": 2,
-  "market_status_text": "2/5",
-  "market_status_label": "Neutral"
+  "asof_utc": "2026-12-10T04:59:27+00:00",
+  "asof_local": "2026-12-09T22:59:27-06:00",
+  "market_status_score": 5,
+  "market_status_text": "5/5",
+  "market_status_label": "Risk On"
 }
